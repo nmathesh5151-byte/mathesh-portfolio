@@ -1,0 +1,16 @@
+node_modules
+.next
+.env*
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+_backup_before_redesign/
+AGENTS.md
+*.log
+*Resume*.pdf
+*Resume*.docx
